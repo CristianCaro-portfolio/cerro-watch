@@ -1,0 +1,20 @@
+# Example ridge camera sites over the Cerros Orientales of Bogota.
+# These are illustrative positions to show how the alert and the bearing work.
+# No camera from this project is installed at these places.
+# heading_deg is the bearing of the image center from true north, hfov_deg the
+# horizontal field of view of the lens.
+cameras:
+  - camera_id: monserrate-n
+    name: Cerro de Monserrate (vista norte)
+    lat: 4.6058
+    lon: -74.0556
+    heading_deg: 15
+    hfov_deg: 90
+    contact: Bomberos Bogota, linea 123
+  - camera_id: guadalupe-n
+    name: Cerro de Guadalupe (vista norte)
+    lat: 4.5917
+    lon: -74.0536
+    heading_deg: 10
+    hfov_deg: 90
+    contact: Bomberos Bogota, linea 123
